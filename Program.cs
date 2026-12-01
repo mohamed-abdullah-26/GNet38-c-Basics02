@@ -33,7 +33,7 @@ namespace ConsoleApp1
             //Create a StringBuilder, Append() the text "Book List", then Append() " - Updated" onto the same 
             //object.Print the final result.
 
-                        StringBuilder name= new StringBuilder();
+            StringBuilder name= new StringBuilder();
             name.Append("Book List");
             name.Append(" - Updated");
             name.ToString();
